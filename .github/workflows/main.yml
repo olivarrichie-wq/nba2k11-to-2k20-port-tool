@@ -1,3 +1,4 @@
+
 name: NBA 2K11 to 2K20 Porter
 
 on:
@@ -20,8 +21,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run Porter
-        run: - name: Run Porter
-  run: python porter.py Neytiri.iff png8087.iff -o sample_report.json
+        run: python porter.py Neytiri.iff png8087.iff -o sample_report.json
+
       - name: Upload report
         uses: actions/upload-artifact@v4
         with:
