@@ -1,0 +1,28 @@
+{
+  "tool": "2K11-to-2K20-Porter prototype",
+  "stage": "IFF validation / format comparison",
+  "source_2k11": {
+    "file": "Neytiri.iff",
+    "bytes": 2355994,
+    "magic_hex": "94 ef 3b ff",
+    "iff_magic_match": true,
+    "header_8_hex": "94 ef 3b ff 64 01 00 00",
+    "header_16_hex": "94 ef 3b ff 64 01 00 00 00 23 f3 1a 00 00 00 00",
+    "sha256": "c7201902073ad1e8a6df541ebd81438696d4ed9b44a7a98e795a361c8c569602",
+    "first_64_hex": "94 ef 3b ff 64 01 00 00 00 23 f3 1a 00 00 00 00 02 00 00 00 0d 00 00 00 0b 00 00 00 45 00 00 00 c1 a9 05 bb c1 a9 05 bb 20 00 00 00 72 46 04 00 07 00 00 00 64 01 00 00 72 46 04 00 00 00 00 00"
+  },
+  "target_2k20_reference": {
+    "file": "png8087.iff",
+    "bytes": 1384448,
+    "magic_hex": "94 ef 3b ff",
+    "iff_magic_match": true,
+    "header_8_hex": "94 ef 3b ff f0 02 00 00",
+    "header_16_hex": "94 ef 3b ff f0 02 00 00 00 15 18 9b 00 00 00 00",
+    "sha256": "0e92ed74b63d46dd30ba1812ecd35de86a2c089800880fafced9c97b99cf47b7",
+    "first_64_hex": "94 ef 3b ff f0 02 00 00 00 15 18 9b 00 00 00 00 02 00 00 00 00 00 00 00 19 00 00 00 00 00 00 00 07 00 00 00 00 00 00 00 b1 01 00 00 00 00 00 00 c1 a9 05 bb c1 a9 05 bb 80 00 00 00 00 00 00 00"
+  },
+  "same_magic": true,
+  "same_size": false,
+  "conversion_status": "NOT CONVERTED",
+  "note": "Both files share the observed 4-byte magic, but that alone does not prove compatible internal chunk layouts. No payload has been transplanted. A verified asset-specific chunk map is required before safe conversion."
+}
